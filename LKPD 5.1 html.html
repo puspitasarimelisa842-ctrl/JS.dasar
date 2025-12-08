@@ -1,0 +1,36 @@
+
+  <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daftar Nama Teman</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    h1 { font-size: 20px; }
+    ul { line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <h1>Daftar Nama Teman</h1>
+  <!-- tempat untuk menampilkan nama -->
+  <ul id="daftar-teman"></ul>
+
+  <script>
+    // array nama teman
+    const teman = ["Alya", "Budi", "Citra", "Dimas", "Eka"];
+
+    // ambil elemen <ul> untuk diisi
+    const ul = document.getElementById("daftar-teman");
+
+    // tampilkan setiap nama sebagai <li> di halaman
+    for (let i = 0; i < teman.length; i++) {
+      const li = document.createElement("li");
+      li.textContent = teman[i];
+      ul.appendChild(li);
+      // juga tulis ke console (opsional)
+      console.log(teman[i]);
+    }
+  </script>
+</body>
+</html>

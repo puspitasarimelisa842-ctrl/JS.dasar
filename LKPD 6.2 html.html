@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Tambah Elemen Baru</title>
+</head>
+<body>
+
+<h3>Daftar Baru:</h3>
+<div id="area"></div>
+<button onclick="tambahElemen()">Tambah Item</button>
+
+<script>
+  function tambahElemen() {
+    let elemenBaru = document.createElement("p");
+    elemenBaru.innerHTML = "Elemen baru ditambahkan!";
+    document.getElementById("area").appendChild(elemenBaru);
+  }
+</script>
+
+</body>
+</html>
+
+ Refleksi:
+1.Apa fungsi document.getElementByld()?
+  jawaban: document.getElementByld() digunakan untuk mengambil elemen HTMl 
+           berdasarkan atribut id sehingga kita bisa mengubah isi,gaya atau menambahkan elemen melalui JavaScript.
+2.Bagaimana cara menambahkan elemen baru ke halaman?
+  jawaban: cara menambahkan elemen baru kehalaman
+           1. Buat dulu elemen baru 
+              document.createElement()
+           2. isi konten elemen 
+              innerHTML = " ..... "
+           3. Tambahkan ke halaman 
+               appendChild()
+contoh : let p = document.CreateElement("p");
+         p.innerHTML = "Halo semua!";
+         document.body.appendChild(p);

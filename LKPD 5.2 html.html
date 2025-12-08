@@ -1,0 +1,69 @@
+
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rata-Rata Nilai Siswa</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    h1 { font-size: 20px; margin-bottom: 8px; }
+    ul { line-height: 1.6; }
+    .hasil { margin-top: 12px; font-weight: bold; }
+    .info { color: #555; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Nilai Siswa</h1>
+
+  <!-- tempat untuk menampilkan daftar nilai -->
+  <ul id="daftar-nilai"></ul>
+
+  <!-- tempat untuk menampilkan rata-rata -->
+  <div id="rata-rata" class="hasil"></div>
+  <div class="info">(Buka Console untuk melihat log juga: tekan F12 → Console)</div>
+
+  <script>
+    // Contoh array nilai (ubah sesuai kebutuhan)
+    const nilai = [80, 90, 75, 85, 95];
+
+    // Ambil elemen untuk ditampilkan
+    const ul = document.getElementById('daftar-nilai');
+    const divRata = document.getElementById('rata-rata');
+
+    // Jika array kosong, tampilkan pesan
+    if (nilai.length === 0) {
+      divRata.textContent = "Belum ada nilai.";
+      console.warn("Array nilai kosong.");
+    } else {
+      // Tampilkan setiap nilai di halaman dan console
+      console.log("Daftar nilai:");
+      for (let i = 0; i < nilai.length; i++) {
+        const li = document.createElement('li');
+        li.textContent = "Nilai ke-" + (i + 1) + ": " + nilai[i];
+        ul.appendChild(li);
+        console.log("Nilai ke-" + (i + 1) + ": " + nilai[i]);
+      }
+
+      // Hitung total dan rata-rata
+      let total = 0;
+      for (let i = 0; i < nilai.length; i++) {
+        total += nilai[i];
+      }
+      const rataRata = total / nilai.length;
+
+      // Tampilkan rata-rata (dibulatkan 2 desimal)
+      divRata.textContent = "Rata-rata nilai siswa adalah: " + rataRata.toFixed(2);
+      console.log("Rata-rata nilai siswa adalah: " + rataRata.toFixed(2));
+    }
+  </script>
+</body>
+</html>
+  
+  refleksi: 
+1.Apa keuntugan menggunakkan array di banding variabel terpisah?
+  jawaban: karena array dapat menyimpan banyak data dalam satu variabel sehingga lebih 
+           efisien,mudah dikelola,dan dapat diproses menggunakan perulangan.
+2.Bagaimana cara menambahkan elemen baru ke array?
+  jawaban: dengan menggunakan push () 
+           contoh: teman.push("dinda")

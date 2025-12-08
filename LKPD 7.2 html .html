@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<label>Masukkan teks:</label>
+<input type="text" oninput="tampil()">
+<p>Hasil: <span id="output"></span></p>
+
+<script>
+function tampil() {
+    let data = event.target.value;
+    document.getElementById("output").innerText = data;
+}
+</script>
+
+</body>
+</html>
+11
+ Refleksi:
+1.Apa perbedaan onclick dan onmouseover?
+ jawaban: event onclik kapan terjadi saat elemen diklik 
+          contoh: tombol di tekan pengguna
+          event onmouseover kapan terjadi saat kursor menyentuh elemen 
+          contoh: Teks berubah saat kursor di arahkan
+2.Mengapa event penting untuk intetaktivitas?
+  jawaban: karena event membuat halaman web bisa merespon
+           tindakan pengguna,seperti klik,input,atau hover.
+           Dengan event,website menjadi lebih interaktif,tidak hanya menampilkan 
+           informasi saja.
+
